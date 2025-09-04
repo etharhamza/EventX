@@ -1,0 +1,2 @@
+# EventX
+event management system
